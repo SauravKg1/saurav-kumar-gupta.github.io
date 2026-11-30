@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Saurav Kumar Gupta</title>
+<meta name="description" content="Saurav Kumar Gupta: software and data engineer, Master of Computer Science at Rice University. Available full time from January 2027.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE occasion: a personal site for recruiters, confident and technical, never loud
+   IDEA a data pipeline diagram: his career flows like records through stations toward one output, a full-time role
+   PICTURE a live pipeline across the hero, glowing tokens travelling from BE to SAP Labs to Rice to McAfee to Jan 2027
+   COLOUR deep sea ground in both themes, sky blue for structure, white ink, signal pink for the destination and key numbers
+   TYPE Hanken Grotesk 300 very large for the name, Hanken Grotesk 400 to 600 for text
+   LAYOUT laptop: name and lens switch across the top, pipeline full width beneath, figures in one ruled row; phone: stacked, pipeline turns vertical */
+:root{color-scheme:dark;--bg:#0a2540;--deep:#071b30;--panel:#0f2f50;--line:#1f4a73;--sky:#8fd3ff;--ink:#ffffff;--mute:#b6c8da;--pink:#ff5c8a}
+:root[data-theme=light],:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Hanken Grotesk",system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+a{color:var(--sky);text-decoration:none}
+a:hover{text-decoration:underline}
+a:focus-visible,button:focus-visible{outline:2px solid var(--pink);outline-offset:3px;border-radius:6px}
+.wrap{max-width:1240px;margin:0 auto}
+.band{padding-block:clamp(40px,6vw,88px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.alt{background:var(--deep)}
+nav{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;gap:20px;padding:12px max(5vw,16px);flex-wrap:wrap}
+nav .me{font-weight:600;color:var(--ink);margin-right:auto}
+nav .links{display:flex;gap:4px 18px;flex-wrap:wrap}
+nav .links a{color:var(--mute);font-size:15px}
+nav .links a:hover{color:var(--ink);text-decoration:none}
+.hero{padding-top:clamp(32px,5vw,64px);padding-bottom:24px}
+.top{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:24px 48px;align-items:end}
+h1{font-weight:300;font-size:clamp(44px,7.4vw,96px);line-height:1.02;letter-spacing:-.03em;margin:0;text-wrap:balance}
+.role{font-size:clamp(20px,2.2vw,26px);color:var(--sky);margin:14px 0 0;font-weight:500}
+.avail{display:inline-flex;align-items:center;gap:10px;margin-top:18px;padding:8px 14px;border:1px solid var(--pink);border-radius:999px;color:var(--ink);font-size:15px}
+.avail i{width:9px;height:9px;border-radius:50%;background:var(--pink);box-shadow:0 0 0 4px color-mix(in srgb,var(--pink) 30%,transparent)}
+.lens{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:18px 20px}
+.lens p{margin:12px 0 0;color:var(--mute);font-size:16px}
+.seg{display:flex;background:var(--deep);border-radius:999px;padding:4px;gap:4px}
+.seg button{flex:1;min-height:44px;border:0;border-radius:999px;background:transparent;color:var(--mute);font:600 15px/1 inherit;font-family:inherit;cursor:pointer}
+.seg button[aria-pressed=true]{background:var(--sky);color:var(--bg)}
+.lab{font-size:14px;color:var(--mute);margin:0 0 8px}
+.cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:10px 18px;border-radius:10px;border:1px solid var(--line);color:var(--ink);font-weight:500;font-size:15px}
+.btn:hover{border-color:var(--sky);text-decoration:none}
+.btn.main{background:var(--pink);border-color:var(--pink);color:#1a0610}
+.btn svg{width:18px;height:18px;fill:currentColor}
+.fig{position:relative;min-height:300px;margin-top:28px;border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:linear-gradient(180deg,var(--bg),var(--deep))}
+.fig>svg{position:absolute;inset:0;width:100%;height:100%}
+.fig text{font-family:"Hanken Grotesk",system-ui,sans-serif;paint-order:stroke;stroke:var(--deep);stroke-width:4px}
+.figcap{font-size:14px;color:var(--mute);margin:10px 0 0}
+.nums{display:grid;grid-template-columns:repeat(auto-fit,minmax(11em,1fr));gap:0;margin-top:28px;border-top:1px solid var(--line)}
+.nums div{padding:18px 18px 4px 0;border-right:1px solid var(--line);margin-right:18px}
+.nums div:last-child{border-right:0}
+.nums b{display:block;font-size:clamp(30px,3.4vw,42px);font-weight:300;line-height:1.05;color:var(--pink);white-space:nowrap}
+.nums span{font-size:14px;color:var(--mute)}
+h2{font-size:clamp(32px,4vw,48px);font-weight:400;letter-spacing:-.02em;line-height:1.05;margin:0 0 8px;text-wrap:balance}
+.sub{color:var(--mute);margin:0 0 32px;max-width:62ch}
+.about{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px 56px}
+.about p{margin:0 0 14px;max-width:62ch}
+.facts{display:grid;gap:0;border-top:1px solid var(--line);align-self:start}
+.facts div{display:grid;grid-template-columns:9em minmax(0,1fr);gap:12px;padding:12px 0;border-bottom:1px solid var(--line)}
+.facts dt{color:var(--mute);font-size:15px}
+.facts dd{margin:0}
+.job{display:grid;grid-template-columns:minmax(0,15em) minmax(0,1fr);gap:16px 40px;padding:28px 0;border-top:1px solid var(--line)}
+.job:last-child{border-bottom:1px solid var(--line)}
+.job h3{font-size:24px;font-weight:500;margin:0;line-height:1.15}
+.job .when{color:var(--sky);font-size:15px;margin-top:6px;white-space:nowrap}
+.job .where{color:var(--mute);font-size:15px}
+.job .title{font-weight:600;margin:0 0 10px}
+.job ul{margin:0;padding-left:1.1em}
+.job li{margin:0 0 8px;max-width:75ch}
+.job li::marker{color:var(--sky)}
+mark{background:none;color:var(--pink);font-weight:600}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
+.tags span{font-size:13px;padding:4px 10px;border-radius:999px;background:var(--deep);border:1px solid var(--line);color:var(--mute)}
+.alt .tags span{background:var(--bg)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr));gap:18px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:22px;display:flex;flex-direction:column;transition:transform .2s,border-color .2s}
+.card:hover{transform:translateY(-3px);border-color:var(--sky)}
+.card h3{font-size:21px;font-weight:600;margin:0 0 4px;line-height:1.2}
+.card .meta{font-size:14px;color:var(--sky);margin:0 0 12px}
+.card p{margin:0 0 10px;color:var(--mute)}
+.card .tags{margin-top:auto;padding-top:10px}
+.card a.more{font-size:15px;margin-top:12px;font-weight:500}
+.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:0 48px}
+.sk{padding:16px 0;border-top:1px solid var(--line)}
+.sk h3{font-size:16px;font-weight:600;margin:0 0 10px}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chips span{font-size:14px;padding:5px 11px;border-radius:8px;background:var(--bg);border:1px solid var(--line);transition:all .25s}
+.chips span.hot{border-color:var(--sky);color:var(--bg);background:var(--sky);font-weight:600}
+.edu{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:18px}
+.edu .card .gpa{font-size:34px;font-weight:300;color:var(--pink);line-height:1;margin:8px 0 12px}
+.certs{list-style:none;padding:0;margin:32px 0 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:0 32px}
+.certs li{padding:14px 0;border-top:1px solid var(--line)}
+.certs b{display:block;font-weight:600}
+.certs span{color:var(--mute);font-size:14px}
+.contact{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:32px 56px;align-items:start}
+.want{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 0}
+.want span{padding:8px 14px;border-radius:999px;border:1px solid var(--sky);color:var(--sky);font-size:15px}
+.reach a{display:grid;grid-template-columns:7em minmax(0,1fr);gap:12px;padding:14px 0;border-top:1px solid var(--line);color:var(--ink)}
+.reach a:last-child{border-bottom:1px solid var(--line)}
+.reach a span:first-child{color:var(--mute);font-size:15px}
+.reach a span:last-child{overflow-wrap:anywhere}
+.reach a:hover{text-decoration:none;color:var(--sky)}
+.copy{margin-top:14px;min-height:44px;padding:10px 16px;border-radius:10px;border:1px solid var(--line);background:transparent;color:var(--ink);font:500 15px inherit;font-family:inherit;cursor:pointer}
+.copy:hover{border-color:var(--sky)}
+footer{padding:28px max(5vw,16px);color:var(--mute);font-size:14px;border-top:1px solid var(--line)}
+footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+@media(max-width:900px){.top,.about,.contact{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.job{grid-template-columns:minmax(0,1fr);gap:8px}.nums div{border-right:0;margin-right:0;border-bottom:1px solid var(--line)}.facts div{grid-template-columns:7em minmax(0,1fr)}nav .links{gap:4px 14px}nav .links a{font-size:14px}.fig{min-height:420px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.card,.chips span{transition:none}}
+</style>
+</head>
+<body>
+
+<nav><div class="wrap">
+  <a class="me" href="#top">Saurav Kumar Gupta</a>
+  <div class="links">
+    <a href="#about">About</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#education">Education</a><a href="#contact">Contact</a>
+  </div>
+</div></nav>
+
+<header class="band hero" id="top"><div class="wrap">
+  <div class="top">
+    <div>
+      <h1>Saurav Kumar Gupta</h1>
+      <p class="role" id="role">Software engineer building backend services and distributed data systems</p>
+      <div class="avail"><i></i>Available full time from January 2027, Houston, TX</div>
+      <div class="cta">
+        <a class="btn main" href="mailto:sauravkg111@gmail.com">Email me</a>
+        <a class="btn" href="https://www.linkedin.com/in/sauravkrgupta"><svg viewBox="0 0 24 24"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.5h4V21H3zM9.5 9.5h3.8v1.6h.05c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.78 2.65 4.78 6.1V21h-4v-5.1c0-1.22-.02-2.78-1.7-2.78-1.7 0-1.96 1.33-1.96 2.7V21h-4z"/></svg>LinkedIn</a>
+        <a class="btn" href="https://github.com/SauravKg1"><svg viewBox="0 0 24 24"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.53-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.84 1.19 3.1 0 4.42-2.7 5.39-5.26 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5z"/></svg>GitHub</a>
+      </div>
+    </div>
+    <div class="lens">
+      <p class="lab">View my profile as a</p>
+      <div class="seg" role="group" aria-label="Profile lens">
+        <button id="lens-sde" aria-pressed="true" data-lens="sde">Software engineer</button>
+        <button id="lens-de" aria-pressed="false" data-lens="de">Data engineer</button>
+      </div>
+      <p id="summary"></p>
+    </div>
+  </div>
+
+  <div class="fig" id="pipe" role="img" aria-label="Career pipeline: BE at Ramaiah Institute of Technology 2021, Software Developer Associate at SAP Labs 2022 to 2025, Master of Computer Science at Rice 2025 to 2026, AI Intern at McAfee summer 2026, full-time role from January 2027"><svg id="pipesvg"></svg></div>
+  <p class="figcap">My career as a pipeline: each stage transformed the last, and the output is ready to ship in January 2027.</p>
+
+  <div class="nums">
+    <div><b>25 min → &lt;1</b><span>Finance issue isolation time with my Copilot Studio agent at McAfee</span></div>
+    <div><b>75</b><span>Production data anomalies cleared in a single day</span></div>
+    <div><b>−40%</b><span>Deployment errors after automating CI/CD at SAP Labs</span></div>
+    <div><b>3+ yrs</b><span>Shipping production backend and data systems at SAP Labs</span></div>
+  </div>
+</div></header>
+
+<section class="band alt" id="about"><div class="wrap">
+  <h2>About me</h2>
+  <p class="sub">Engineer who likes the unglamorous parts done right: clean data, reliable services, fast deploys.</p>
+  <div class="about">
+    <div>
+      <p>I'm a Master of Computer Science candidate at Rice University (AI and Data Science), graduating in December 2026. Before Rice, I spent more than three years at SAP Labs in Bengaluru building Java backend services, ETL logic over SAP HANA, REST APIs and CI/CD automation for the Sustainability Footprint Management product.</p>
+      <p>This summer at McAfee I built a config-driven data quality and anomaly detection framework in PySpark on Databricks, and shipped a Teams-native agent that turns executive finance questions into DAX queries.</p>
+      <p>I use AI developer tools (Claude Code, GitHub Copilot, ChatGPT/Codex) every day to move faster on design, code and tests, and I teach as a graduate TA at Rice.</p>
+    </div>
+    <dl class="facts">
+      <div><dt>Based in</dt><dd>Houston, TX</dd></div>
+      <div><dt>Studying</dt><dd>Master of Computer Science, Rice University (GPA 3.82/4)</dd></div>
+      <div><dt>Graduating</dt><dd>December 2026</dd></div>
+      <div><dt>Available</dt><dd>Full time from January 2027</dd></div>
+      <div><dt>Strongest in</dt><dd>Java, Python, SQL, PySpark, Databricks, AWS</dd></div>
+      <div><dt>Now</dt><dd>Teaching Assistant, COMP 531, Rice</dd></div>
+    </dl>
+  </div>
+</div></section>
+
+<section class="band" id="experience"><div class="wrap">
+  <h2>Experience</h2>
+  <p class="sub">Production work across data platforms, backend services and developer tooling.</p>
+  <div id="jobs"></div>
+</div></section>
+
+<section class="band alt" id="projects"><div class="wrap">
+  <h2>Projects</h2>
+  <p class="sub">Systems, algorithms and ML work from Rice and beyond.</p>
+  <div class="grid" id="projgrid"></div>
+</div></section>
+
+<section class="band" id="skills"><div class="wrap">
+  <h2>Skills</h2>
+  <p class="sub" id="skillnote">Highlighted skills match the lens you picked at the top.</p>
+  <div class="skills" id="skillgrid"></div>
+</div></section>
+
+<section class="band alt" id="education"><div class="wrap">
+  <h2>Education and certifications</h2>
+  <p class="sub">Formal training in computer science, AI and data science.</p>
+  <div class="edu">
+    <div class="card">
+      <h3>Rice University</h3>
+      <p class="meta">Houston, TX, Aug 2025 to Dec 2026 (expected)</p>
+      <p style="color:var(--ink)">Master of Computer Science, AI and Data Science</p>
+      <div class="gpa">3.82<span style="font-size:18px;color:var(--mute)"> / 4</span></div>
+      <p>Coursework: Machine Learning with Graphs, Reinforcement Learning, Software Engineering Methodology, Algorithmic Foundations of Machine Learning, Web Development.</p>
+    </div>
+    <div class="card">
+      <h3>MS Ramaiah Institute of Technology</h3>
+      <p class="meta">Bangalore, India, graduated Aug 2021</p>
+      <p style="color:var(--ink)">Bachelor of Engineering, Information Science and Engineering</p>
+      <div class="gpa">8.44<span style="font-size:18px;color:var(--mute)"> / 10</span></div>
+    </div>
+  </div>
+  <ul class="certs">
+    <li><b>AWS Certified Developer Associate</b><span>Amazon Web Services, DVA-C02</span></li>
+    <li><b>Cloud Native Java Developer</b><span>SAP Labs</span></li>
+    <li><b>Python for Everybody</b><span>Coursera</span></li>
+    <li><b>Database Management Essentials</b><span>Coursera</span></li>
+  </ul>
+</div></section>
+
+<section class="band" id="contact"><div class="wrap contact">
+  <div>
+    <h2>Let's build something reliable</h2>
+    <p class="sub" style="margin-bottom:0">I'm looking for full-time roles starting January 2027. If your team ships backend systems or data platforms, I'd love to talk.</p>
+    <div class="want"><span>Software Engineer</span><span>Data Engineer</span><span>ML Engineer</span><span>Backend Engineer</span></div>
+  </div>
+  <div>
+    <div class="reach">
+      <a href="mailto:sauravkg111@gmail.com"><span>Email</span><span>sauravkg111@gmail.com</span></a>
+      <a href="https://www.linkedin.com/in/sauravkrgupta"><span>LinkedIn</span><span>linkedin.com/in/sauravkrgupta</span></a>
+      <a href="https://github.com/SauravKg1"><span>GitHub</span><span>github.com/SauravKg1</span></a>
+      <a href="mailto:sg275@rice.edu"><span>Rice email</span><span>sg275@rice.edu</span></a>
+    </div>
+    <button class="copy" id="copymail" type="button">Copy email address</button>
+  </div>
+</div></section>
+
+<footer><div class="wrap">
+  <span>© 2026 Saurav Kumar Gupta</span>
+  <span>Houston, TX</span>
+</div></footer>
+
+<script>
+{
+const S={
+  sde:{role:"Software engineer building backend services and distributed data systems",
+    sum:"Software engineer with 3+ years building production backend services and distributed data systems at SAP Labs, plus an AI engineering internship at McAfee. I design, test and deploy software in Java, Python and SQL on AWS and Linux."},
+  de:{role:"Data engineer building pipelines, lakehouses and data quality at scale",
+    sum:"Data engineer with 3+ years building production data pipelines and backend services at SAP Labs, plus data quality automation on Databricks at McAfee. I build batch and streaming ETL/ELT, lakehouse models and distributed processing in Python, SQL and PySpark."}
+};
+
+const jobs=[
+  {co:"McAfee",where:"Frisco, TX",when:"Jun 2026 - Aug 2026",title:"AI Intern",
+   pts:["Shipped a Teams-native Copilot Studio agent that converts executive finance questions into DAX queries over Power BI, cutting issue isolation time from <mark>25 minutes to under 1 minute</mark>.",
+        "Engineered a config-driven data quality and anomaly detection framework in PySpark on Databricks across <mark>15 production tables</mark> (Amazon S3, AWS Glue Catalog), built with Claude Code; consolidated alerts to 1 per group with auto-filed Jira tickets.",
+        "Cleared a <mark>75-anomaly</mark> production data cascade in a single day using the framework and Databricks Genie for root-cause queries, replacing manual triage for the data platform team."],
+   tags:["PySpark","Databricks","Delta Lake","AWS Glue","Amazon S3","Copilot Studio","Power BI","DAX","Jira"]},
+  {co:"SAP Labs",where:"Bengaluru, India",when:"Mar 2022 - Aug 2025",title:"Software Developer Associate",
+   pts:["Led development on the Sustainability Footprint Management product, building Java backend services and ETL logic over SAP HANA to compute product and corporate greenhouse gas footprints (PCF, CCF) for compliance reporting.",
+        "Developed calculation logic for freight and production emissions across multi-tenant customer datasets, improving reporting accuracy for enterprise sustainability disclosures.",
+        "Designed and shipped REST APIs that automated monthly application usage reporting, replacing manual extraction and enabling data-driven product decisions.",
+        "Built a reusable Java data cleanup and validation library and rebuilt the analytics dashboard, reducing downstream data inconsistencies by <mark>40%</mark> and improving performance by <mark>20%</mark>.",
+        "Streamlined deployments across Data Warehouse Cloud and multi-tenant SAP BTP and automated CI/CD with GitHub Actions, cutting deployment time <mark>25%</mark>, manual release effort <mark>25%</mark> and deployment errors <mark>40%</mark>."],
+   tags:["Java","SAP HANA","REST APIs","SAP BTP","Data Warehouse Cloud","GitHub Actions","CI/CD"]},
+  {co:"Rice University",where:"Houston, TX",when:"Aug 2026 - Present",title:"Teaching Assistant, COMP 531",
+   pts:["Support <mark>50+</mark> graduate students through weekly office hours, assignment grading and project debugging alongside the course instructor and a co-TA."],
+   tags:["Teaching","Mentoring","Debugging"]}
+];
+
+const projects=[
+  {n:"ShortenByte",m:"Distributed URL shortener, COMP 539, team of 2, Jan to May 2026",
+   d:["Built and deployed a full-stack URL shortening service on Google App Engine with a React and Vite front end, Spring Boot REST services and Cloud Bigtable as the datastore.","Implemented JWT-based role access control and delivered a live production demo."],
+   t:["Spring Boot","React","Vite","Cloud Bigtable","App Engine","JWT"],
+   url:"https://github.com/SauravKg1/COMP539-UrlShortener-Backend"},
+  {n:"Real-time stream analytics with adaptive Count-Min Sketch",m:"COMP 580, Jan to Mar 2026",
+   d:["Designed 4 deletion-free, recency-aware Count-Min Sketch variants (Ring Buffer, Hokusai, Ada-Sketch, Burst Sketch) for sublinear-memory frequency estimation.","Replayed 9M Reddit 4-gram events through a Python streaming pipeline; co-designed and benchmarked Hokusai and Burst Sketch end to end."],
+   t:["Python","Streaming","Probabilistic data structures"],
+   url:"https://github.com/SauravKg1/COMP580-ProbabilisticAlgorithmsAndDataStructures"},
+  {n:"PacWar",m:"AI and evolutionary algorithms, Oct to Dec 2025",
+   d:["Evolved a dominant species with a multi-objective genetic algorithm using MAP-Elites and parallel evaluation."],
+   t:["Genetic algorithms","MAP-Elites","Parallelism"]},
+  {n:"Network anomaly detection",m:"Machine learning on the UNSW dataset",
+   d:["Trained and compared classifiers to flag malicious network traffic, reaching 91% accuracy with Random Forest."],
+   t:["Python","scikit-learn","Random Forest"]},
+  {n:"Banking application",m:"Java backend",
+   d:["Built a Java banking application with ACID-compliant transactions for consistent account operations."],
+   t:["Java","SQL","ACID transactions"]}
+];
+
+const skills=[
+  {h:"Languages",s:[["Java","sde"],["Python","both"],["SQL","both"],["C",""],["JavaScript","sde"],["TypeScript","sde"]]},
+  {h:"Data engineering",s:[["PySpark","de"],["Databricks","de"],["Delta Lake","de"],["Delta Live Tables","de"],["Unity Catalog","de"],["Lakehouse and medallion architecture","de"],["ETL/ELT pipelines","de"],["Batch and stream processing","both"],["Data modeling","de"],["Data warehousing","de"],["Data quality and validation","de"],["pandas","de"],["NumPy",""]]},
+  {h:"Warehouses and storage",s:[["Google BigQuery","de"],["Amazon Redshift","de"],["SAP HANA","both"],["Cloud Bigtable","sde"],["Amazon S3","de"],["AWS Glue Data Catalog","de"]]},
+  {h:"Orchestration and streaming",s:[["Databricks Workflows","de"],["AWS Step Functions","de"],["AWS Glue jobs","de"],["Amazon Kinesis","de"]]},
+  {h:"Backend and web",s:[["Spring Boot","sde"],["REST API design","sde"],["Node.js","sde"],["React","sde"],["Vite",""],["JWT authentication","sde"]]},
+  {h:"Cloud and DevOps",s:[["AWS (S3, Glue, EMR, Lambda, EC2)","both"],["Google App Engine","sde"],["SAP BTP",""],["Linux/Unix","sde"],["Docker","both"],["Git",""],["GitHub Actions","sde"],["CI/CD","sde"]]},
+  {h:"Software engineering",s:[["Data structures and algorithms","sde"],["Distributed systems","both"],["System design","sde"],["Software testing","sde"],["Agile (Jira)",""]]},
+  {h:"Analytics and AI tools",s:[["Claude Code","both"],["GitHub Copilot","both"],["ChatGPT/Codex",""],["Microsoft Copilot Studio",""],["Databricks Genie","de"],["Power BI","de"],["DAX","de"]]}
+];
+
+const esc=x=>String(x).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+
+document.getElementById("jobs").innerHTML=jobs.map(j=>`<article class="job"><div><h3>${j.co}</h3><div class="when">${j.when}</div><div class="where">${j.where}</div></div><div><p class="title">${j.title}</p><ul>${j.pts.map(p=>`<li>${p}</li>`).join("")}</ul><div class="tags">${j.tags.map(t=>`<span>${esc(t)}</span>`).join("")}</div></div></article>`).join("");
+
+document.getElementById("projgrid").innerHTML=projects.map(p=>`<article class="card"><h3>${esc(p.n)}</h3><p class="meta">${esc(p.m)}</p>${p.d.map(x=>`<p>${esc(x)}</p>`).join("")}${p.url?`<a class="more" href="${p.url}">View code on GitHub ↗</a>`:""}<div class="tags">${p.t.map(t=>`<span>${esc(t)}</span>`).join("")}</div></article>`).join("");
+
+const drawSkills=l=>{document.getElementById("skillgrid").innerHTML=skills.map(g=>`<div class="sk"><h3>${esc(g.h)}</h3><div class="chips">${g.s.map(([n,k])=>`<span class="${k===l||k==="both"?"hot":""}">${esc(n)}</span>`).join("")}</div></div>`).join("")};
+
+const setLens=l=>{
+  document.getElementById("role").textContent=S[l].role;
+  document.getElementById("summary").textContent=S[l].sum;
+  for(const b of document.querySelectorAll(".seg button"))b.setAttribute("aria-pressed",b.dataset.lens===l?"true":"false");
+  drawSkills(l);
+  try{localStorage.setItem("lens",l)}catch(e){}
+};
+for(const b of document.querySelectorAll(".seg button"))b.addEventListener("click",()=>setLens(b.dataset.lens));
+let start="sde";try{const v=localStorage.getItem("lens");if(v==="de"||v==="sde")start=v}catch(e){}
+setLens(start);
+
+document.getElementById("copymail").addEventListener("click",e=>{
+  const b=e.currentTarget;
+  Promise.resolve().then(()=>navigator.clipboard.writeText("sauravkg111@gmail.com")).then(()=>{b.textContent="Copied sauravkg111@gmail.com"},()=>{b.textContent="sauravkg111@gmail.com"});
+});
+
+/* pipeline picture */
+const st=[
+  {a:"2021",b:"BE, Information Science",c:"Ramaiah Institute"},
+  {a:"2022 - 2025",b:"Software Developer",c:"SAP Labs"},
+  {a:"2025 - 2026",b:"Master of CS",c:"Rice University"},
+  {a:"Summer 2026",b:"AI Intern",c:"McAfee"},
+  {a:"Jan 2027",b:"Full-time role",c:"Your team?",end:true}
+];
+const box=document.getElementById("pipe"),s=document.getElementById("pipesvg");
+const reduce=matchMedia("(prefers-reduced-motion: reduce)").matches;
+let path=null,len=0,dots=[];
+const draw=()=>{
+  const W=box.clientWidth,H=box.clientHeight;if(!W||!H)return;
+  const vert=W<520;let pts;
+  if(vert){const x=44,t=50,bm=50;pts=st.map((_,i)=>[x+(i%2?18:0),t+i*(H-t-bm)/(st.length-1)])}
+  else{const l=Math.max(112,W*.09),r=Math.max(96,W*.09);pts=st.map((_,i)=>[l+i*(W-l-r)/(st.length-1),H*.5+(i%2?28:-28)])}
+  let d=`M${pts[0][0]},${pts[0][1]}`;
+  for(let i=1;i<pts.length;i++){const[p0,p1]=[pts[i-1],pts[i]];d+=vert?` C${p0[0]},${(p0[1]+p1[1])/2} ${p1[0]},${(p0[1]+p1[1])/2} ${p1[0]},${p1[1]}`:` C${(p0[0]+p1[0])/2},${p0[1]} ${(p0[0]+p1[0])/2},${p1[1]} ${p1[0]},${p1[1]}`}
+  let g="";
+  for(let i=0;i<9;i++){const y=(i+.5)*H/9;g+=`<line x1="0" x2="${W}" y1="${y}" y2="${y}" stroke="#12385d" stroke-width="1"/>`}
+  let n="";
+  pts.forEach(([x,y],i)=>{
+    const o=st[i],col=o.end?"var(--pink)":"var(--sky)";
+    n+=`<circle cx="${x}" cy="${y}" r="${o.end?22:16}" fill="var(--deep)" stroke="${col}" stroke-width="3"/>`;
+    n+=`<circle cx="${x}" cy="${y}" r="${o.end?9:6}" fill="${col}"/>`;
+    if(vert){const tx=x+(o.end?36:30);n+=`<text x="${tx}" y="${y-12}" fill="${col}" font-size="14" font-weight="600">${o.a}</text><text x="${tx}" y="${y+8}" fill="#fff" font-size="16" font-weight="600">${o.b}</text><text x="${tx}" y="${y+27}" fill="var(--mute)" font-size="14">${o.c}</text>`}
+    else{const up=i%2===0,ty=up?y-48:y+46;n+=`<text x="${x}" y="${ty}" text-anchor="middle" fill="${col}" font-size="14" font-weight="600">${o.a}</text><text x="${x}" y="${ty+(up?-40:20)}" text-anchor="middle" fill="#fff" font-size="${W<820?14:17}" font-weight="600">${o.b}</text><text x="${x}" y="${ty+(up?-20:40)}" text-anchor="middle" fill="var(--mute)" font-size="14">${o.c}</text>`}
+  });
+  s.innerHTML=`${g}<path id="route" d="${d}" fill="none" stroke="#1f4a73" stroke-width="14" stroke-linecap="round"/><path d="${d}" fill="none" stroke="var(--sky)" stroke-width="2" stroke-dasharray="2 10" stroke-linecap="round" opacity=".7"/><g id="dots"></g>${n}`;
+  path=s.querySelector("#route");len=path.getTotalLength();
+  const dg=s.querySelector("#dots");dots=[];
+  for(let i=0;i<7;i++){const c=document.createElementNS("http://www.w3.org/2000/svg","circle");c.setAttribute("r",i%3?"4":"5.5");c.setAttribute("fill",i%3?"var(--sky)":"var(--pink)");dg.appendChild(c);dots.push({c,o:i/7})}
+  place(0);
+};
+const place=t=>{if(!path)return;for(const k of dots){const p=path.getPointAtLength(((k.o+t)%1)*len);k.c.setAttribute("cx",p.x);k.c.setAttribute("cy",p.y)}};
+const ro=new ResizeObserver(draw);ro.observe(box);
+if(!reduce){let t0=null;const tick=ts=>{if(t0===null)t0=ts;place(((ts-t0)/16000)%1);requestAnimationFrame(tick)};requestAnimationFrame(tick)}
+}
+</script>
+</body>
+</html>
