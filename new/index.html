@@ -5,6 +5,11 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Saurav Kumar Gupta</title>
 <meta name="description" content="Saurav Kumar Gupta: software and data engineer. Projects in AI agents, distributed backends and stream analytics. Master of Computer Science, Rice University.">
+<meta name="theme-color" content="#0a2540">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Saurav Kumar Gupta, software and data engineer">
+<meta property="og:description" content="Projects in AI agents, distributed backends and stream analytics. Available full time from January 2027.">
+<meta property="og:image" content="https://sauravkg1.github.io/saurav-kumar-gupta.github.io/new/img/saurav.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
@@ -15,7 +20,7 @@
    COLOUR deep sea ground in both themes, sky blue for structure, white ink, signal pink for results
    TYPE Hanken Grotesk 300 large for headings, 400 to 600 for text
    LAYOUT hero with photo and project index; then case studies full width (text beside picture), more projects grid, skills, short experience, contact; phone stacks */
-:root{color-scheme:dark;--bg:#0a2540;--deep:#071b30;--panel:#0f2f50;--line:#1f4a73;--sky:#8fd3ff;--ink:#ffffff;--mute:#b6c8da;--pink:#ff5c8a;--ok:#6ee7b7}
+:root{color-scheme:dark;--bg:#0a2540;--deep:#071b30;--panel:#0f2f50;--line:#1f4a73;--sky:#8fd3ff;--ink:#ffffff;--mute:#b6c8da;--body:#dbe6f1;--pink:#ff5c8a;--ok:#6ee7b7}
 :root[data-theme=light],:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:72px}
@@ -32,18 +37,20 @@ nav .wrap{display:flex;align-items:center;gap:8px 20px;padding:12px max(5vw,16px
 nav .me{font-weight:600;color:var(--ink);margin-right:auto}
 nav .links{display:flex;gap:4px 18px;flex-wrap:wrap}
 nav .links a{color:var(--mute);font-size:15px}
-nav .links a:hover{color:var(--ink);text-decoration:none}
+nav .links a:hover,nav .links a.on{color:var(--ink);text-decoration:none}
+nav .links a.on{box-shadow:inset 0 -2px 0 var(--pink)}
+.skip{position:absolute;left:12px;top:-60px;z-index:20;background:var(--pink);color:#1a0610;padding:10px 14px;border-radius:8px;font-weight:600}.skip:focus{top:12px}
 h1{font-weight:300;font-size:clamp(42px,6.4vw,84px);line-height:1.02;letter-spacing:-.03em;margin:0;text-wrap:balance}
 h2{font-size:clamp(32px,4vw,48px);font-weight:300;letter-spacing:-.02em;line-height:1.05;margin:0 0 8px;text-wrap:balance}
-.sub{color:var(--mute);margin:0 0 28px;max-width:64ch}
+.sub{color:var(--body);margin:0 0 28px;max-width:64ch}
 .hero{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:32px 56px;align-items:center}
 .role{font-size:clamp(19px,2vw,24px);color:var(--sky);margin:14px 0 0;font-weight:500}
-.intro{color:var(--mute);max-width:58ch;margin:16px 0 0}
+.intro{color:var(--body);max-width:58ch;margin:16px 0 0}
 .avail{display:inline-flex;align-items:center;gap:10px;margin-top:18px;padding:8px 14px;border:1px solid var(--pink);border-radius:999px;font-size:15px}
 .avail i{width:9px;height:9px;border-radius:50%;background:var(--pink);box-shadow:0 0 0 4px color-mix(in srgb,var(--pink) 30%,transparent);flex:none}
 .cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
 .btn{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:10px 18px;border-radius:10px;border:1px solid var(--line);color:var(--ink);font-weight:500;font-size:15px}
-.btn:hover{border-color:var(--sky);text-decoration:none}
+.btn{transition:transform .15s,border-color .15s,background .15s}.btn:hover{border-color:var(--sky);text-decoration:none;transform:translateY(-1px)}.btn:active{transform:translateY(1px)}
 .btn.main{background:var(--pink);border-color:var(--pink);color:#1a0610}
 .btn svg{width:18px;height:18px;fill:currentColor}
 .photo{position:relative;justify-self:end;width:min(100%,320px)}
@@ -55,9 +62,6 @@ h2{font-size:clamp(32px,4vw,48px);font-weight:300;letter-spacing:-.02em;line-hei
 .index a:hover{text-decoration:none;color:var(--sky)}
 .index b{display:block;font-weight:600}
 .index span{font-size:14px;color:var(--mute)}
-.filters{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 28px}
-.filters button{min-height:44px;padding:8px 16px;border-radius:999px;border:1px solid var(--line);background:transparent;color:var(--mute);font:500 15px/1 inherit;font-family:inherit;cursor:pointer}
-.filters button[aria-pressed=true]{background:var(--sky);border-color:var(--sky);color:var(--bg)}
 .case{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:28px 48px;padding:40px 0;border-top:1px solid var(--line)}
 .case:first-of-type{border-top:0;padding-top:8px}
 .case.flip>.pic{order:-1}
@@ -70,19 +74,18 @@ h2{font-size:clamp(32px,4vw,48px);font-weight:300;letter-spacing:-.02em;line-hei
 .case ul{margin:0;padding-left:1.1em}
 .case li{margin:0 0 6px;max-width:64ch}
 .case li::marker{color:var(--sky)}
-.res{display:grid;grid-template-columns:repeat(auto-fit,minmax(8.5em,1fr));gap:10px;margin:18px 0 0}
-.res div{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+.res{display:grid;grid-template-columns:repeat(auto-fit,minmax(8em,1fr));gap:4px 20px;margin:18px 0 0}
+.res div{border-top:1px solid var(--line);padding:12px 0 0}
 .res b{display:block;font-size:26px;font-weight:300;line-height:1.1;color:var(--pink);white-space:nowrap}
 .res span{font-size:13px;color:var(--mute);line-height:1.35;display:block;margin-top:4px}
-.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:16px}
-.tags span{font-size:13px;padding:4px 10px;border-radius:999px;background:var(--deep);border:1px solid var(--line);color:var(--mute)}
-.alt .tags span{background:var(--bg)}
+.tags{margin-top:16px;font-size:14px;color:var(--mute)}
+.tags::before{content:"Stack: ";color:var(--sky);font-weight:600}.tags span:not(:last-child)::after{content:", "}
 .links2{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
-.pic{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:22px;align-self:start}
+.pic{align-self:start;padding-top:6px;border-top:2px solid var(--sky)}
 .pic .cap{font-size:14px;color:var(--mute);margin:14px 0 0}
-.pic h5{font-size:15px;font-weight:600;margin:0 0 14px}
+.pic h4.ph{font-size:15px;font-weight:600;color:var(--ink);margin:14px 0 14px}
 .flow{list-style:none;margin:0;padding:0;display:grid;gap:12px}
-.node{position:relative;background:var(--deep);border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+.node{position:relative;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:12px 14px}
 .node b{display:block;font-size:15px}
 .node span{display:block;font-size:13px;color:var(--mute);line-height:1.4}
 .node.key{border-color:var(--sky)}
@@ -102,21 +105,21 @@ h2{font-size:clamp(32px,4vw,48px);font-weight:300;letter-spacing:-.02em;line-hei
 .tables{display:grid;gap:6px;margin-top:8px}
 .tables code{font-size:12px;background:var(--bg);border:1px solid var(--line);border-radius:6px;padding:3px 6px;color:var(--sky);overflow-wrap:anywhere}
 .roles{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:8px;margin-top:14px}
-.roles div{background:var(--deep);border:1px solid var(--line);border-radius:10px;padding:10px 12px;font-size:13px;color:var(--mute)}
+.roles div{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:10px 12px;font-size:13px;color:var(--mute)}
 .roles b{display:block;color:var(--ink);font-size:14px;margin-bottom:2px}
 .bars{display:grid;gap:8px;margin-bottom:18px}
 .bar{display:grid;grid-template-columns:7.5em minmax(0,1fr) 5.5em;align-items:center;gap:10px;font-size:14px}
-.bar .t{height:14px;background:var(--deep);border-radius:4px;overflow:hidden}
+.bar .t{height:14px;background:var(--panel);border-radius:4px;overflow:hidden}
 .bar .t i{display:block;height:100%;background:var(--sky);border-radius:4px}
 .bar.hi .t i{background:var(--pink)}
 .bar .v{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums;color:var(--mute)}
 .bar.hi .v{color:var(--ink);font-weight:600}
 .mgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:18px;margin-top:8px}
 .mini{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:22px;display:flex;flex-direction:column;transition:transform .2s,border-color .2s}
-.mini:hover{transform:translateY(-3px);border-color:var(--sky)}
+.mini:hover{transform:translateY(-2px);border-color:var(--sky)}
 .mini h3{font-size:20px;font-weight:600;margin:0 0 4px;line-height:1.2}
 .mini .ctx{margin-bottom:10px}
-.mini p{margin:0 0 10px;color:var(--mute)}
+.mini p{margin:0 0 10px;color:var(--body)}
 .mini .big{font-size:34px;font-weight:300;color:var(--pink);line-height:1;margin:4px 0 10px}
 .mini .tags{margin-top:auto;padding-top:8px}
 .lens{display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px;margin:0 0 24px}
@@ -136,7 +139,7 @@ h2{font-size:clamp(32px,4vw,48px);font-weight:300;letter-spacing:-.02em;line-hei
 .job .ctx{margin:6px 0 2px}
 .job .ti{font-weight:600;margin:0 0 10px;font-size:15px}
 .job ul{margin:0;padding-left:1.1em}
-.job li{margin:0 0 8px;color:var(--mute)}
+.job li{margin:0 0 8px;color:var(--body)}
 .job li::marker{color:var(--sky)}
 mark{background:none;color:var(--pink);font-weight:600}
 .edu{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:0 32px;margin-top:36px}
@@ -144,8 +147,8 @@ mark{background:none;color:var(--pink);font-weight:600}
 .edu b{display:block;font-weight:600}
 .edu span{color:var(--mute);font-size:14px;display:block}
 .contact{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:32px 56px;align-items:start}
-.want{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 0}
-.want span{padding:8px 14px;border-radius:999px;border:1px solid var(--sky);color:var(--sky);font-size:15px}
+.want{margin:16px 0 0;font-size:17px}
+.want span{color:var(--sky);font-weight:600}.want span:not(:last-child)::after{content:", ";color:var(--body);font-weight:400}
 .reach a{display:grid;grid-template-columns:7em minmax(0,1fr);gap:12px;padding:14px 0;border-top:1px solid var(--line);color:var(--ink)}
 .reach a:last-child{border-bottom:1px solid var(--line)}
 .reach a span:first-child{color:var(--mute);font-size:15px}
@@ -155,12 +158,16 @@ mark{background:none;color:var(--pink);font-weight:600}
 .copy:hover{border-color:var(--sky)}
 footer{padding:28px max(5vw,16px);color:var(--mute);font-size:14px;border-top:1px solid var(--line)}
 footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+@media(min-width:901px){.pic{position:sticky;top:88px}}
 @media(max-width:900px){.hero,.contact,.case{grid-template-columns:minmax(0,1fr)}.case.flip>.pic{order:0}.photo{justify-self:start;width:min(100%,300px)}.photo .tag{left:auto;right:-10px}}
 @media(max-width:600px){.arch{grid-template-columns:minmax(0,1fr)}.arch .arrow i{transform:rotate(90deg)}.outs{grid-template-columns:minmax(0,1fr)}.pair,.roles{grid-template-columns:minmax(0,1fr)}.bar{grid-template-columns:6em minmax(0,1fr) 4.8em;font-size:13px}nav .links{gap:4px 14px}nav .links a{font-size:14px}.photo{width:min(100%,200px);order:-1}.photo .tag{display:none}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.mini,.chips span{transition:none}.flow.live .pulse{animation:none}}
+@keyframes up{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.hero>*{animation:up .7s cubic-bezier(.2,.7,.2,1) both}.hero>*+*{animation-delay:.12s}
+@media(prefers-reduced-motion:reduce){.hero>*{animation:none}.btn{transition:none}html{scroll-behavior:auto}.mini,.chips span{transition:none}.flow.live .pulse{animation:none}}
 </style>
 </head>
 <body>
+<a class="skip" href="#projects">Skip to projects</a>
 
 <nav><div class="wrap">
   <a class="me" href="#top">Saurav Kumar Gupta</a>
@@ -184,7 +191,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
       </div>
     </div>
     <figure class="photo" style="margin:0">
-      <img src="img/saurav.jpg" alt="Portrait of Saurav Kumar Gupta" width="720" height="887">
+      <img fetchpriority="high" src="img/saurav.jpg" alt="Portrait of Saurav Kumar Gupta" width="720" height="887">
       <figcaption class="tag"><b>MCS, Rice University</b>AI and Data Science, Dec 2026</figcaption>
     </figure>
   </div>
@@ -198,14 +205,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 
 <section class="band alt" id="projects"><div class="wrap">
   <h2>Projects</h2>
-  <p class="sub">Three case studies in depth, then smaller work. Each one links to its code.</p>
-  <div class="filters" role="group" aria-label="Filter projects">
-    <button id="f-all" data-f="all" aria-pressed="true">All</button>
-    <button id="f-ai" data-f="ai" aria-pressed="false">AI and agents</button>
-    <button id="f-be" data-f="be" aria-pressed="false">Backend and cloud</button>
-    <button id="f-data" data-f="data" aria-pressed="false">Data and streaming</button>
-    <button id="f-ml" data-f="ml" aria-pressed="false">ML and algorithms</button>
-  </div>
+  <p class="sub">Three in depth, then smaller work. Each links to its code.</p>
 
   <article class="case" id="p-ap" data-cat="ai data be">
     <div>
@@ -232,7 +232,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
       <div class="links2"><a class="btn" href="https://github.com/SauravKg1/galatiq-invoice-processing">View code on GitHub ↗</a></div>
     </div>
     <div class="pic">
-      <h5>Agent graph: how one invoice flows</h5>
+      <h4 class="ph">Agent graph: how one invoice flows</h4>
       <ol class="flow live" id="apflow">
         <li class="node"><span class="pulse" aria-hidden="true"></span><b>Ingestion agent</b><span>Any format to a Pydantic schema; vision or OCR for scans; self-correcting re-read</span></li>
         <li class="node"><b>Validation agent</b><span>Rules first (math, stock, PO match, duplicates, fraud score), then a Grok investigator with 6 lookup tools</span></li>
@@ -242,7 +242,6 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
         <li class="outs" style="list-style:none"><div class="o1">Pay once, ever</div><div class="o2">Reject with reason</div><div class="o3">Human review</div></li>
         <li class="node"><b>Communication agent</b><span>Drafts remittance, correction and security notes; never auto-sends</span></li>
       </ol>
-      <p class="cap">Every hop is a typed state update, so each step can be inspected, replayed and tested alone.</p>
     </div>
   </article>
 
@@ -265,11 +264,10 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
       <div class="links2"><a class="btn" href="https://github.com/SauravKg1/COMP580-ProbabilisticAlgorithmsAndDataStructures">View code on GitHub ↗</a></div>
     </div>
     <div class="pic">
-      <h5>Throughput, events per second (width 16384, depth 4)</h5>
+      <h4 class="ph">Throughput on the 9M-event stream (width 16384, depth 4)</h4>
       <div class="bars" id="thr"></div>
-      <h5>Memory footprint (log scale)</h5>
+      <h4 class="ph">Memory footprint (log scale)</h4>
       <div class="bars" id="mem"></div>
-      <p class="cap">From our benchmark results on the 9M-event Reddit n-gram stream. Same hash seeds across models.</p>
     </div>
   </article>
 
@@ -290,7 +288,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
       <div class="links2"><a class="btn" href="https://github.com/SauravKg1/COMP539-UrlShortener-Backend">View backend on GitHub ↗</a></div>
     </div>
     <div class="pic">
-      <h5>Architecture</h5>
+      <h4 class="ph">Architecture</h4>
       <div class="arch">
         <div class="node"><b>Web app</b><span>React and Vite on Firebase Hosting</span></div>
         <div class="arrow"><i>→</i>REST<br>+ JWT</div>
@@ -302,7 +300,6 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
         <div><b>User</b>Register, log in, create links, see only their own links</div>
         <div><b>Admin</b>Manage every link and user: expiry, enable, block, delete</div>
       </div>
-      <p class="cap">Frontend and backend deploy independently; a profile switch moves storage between memory and Bigtable.</p>
     </div>
   </article>
 
@@ -345,7 +342,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 
 <section class="band alt" id="experience"><div class="wrap">
   <h2>Experience</h2>
-  <p class="sub">The highlights. My resume has the full detail.</p>
+  <p class="sub">Where I learned to ship: production data platforms, backend services and CI/CD.</p>
   <div class="jobs">
     <article class="job">
       <h3>McAfee</h3><p class="ctx">Jun to Aug 2026, Frisco, TX</p><p class="ti">AI Intern</p>
@@ -382,7 +379,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
   <div>
     <h2>Let's build something reliable</h2>
     <p class="sub" style="margin-bottom:0">I'm looking for full-time roles starting January 2027. If your team ships backend systems, data platforms or AI applications, I'd love to talk.</p>
-    <div class="want"><span>Software Engineer</span><span>Data Engineer</span><span>ML Engineer</span><span>Backend Engineer</span></div>
+    <div class="want">Roles I'm targeting: <span>Software Engineer</span><span>Data Engineer</span><span>ML Engineer</span><span>Backend Engineer</span></div>
   </div>
   <div>
     <div class="reach">
@@ -419,13 +416,6 @@ for(const b of document.querySelectorAll(".seg button"))b.addEventListener("clic
 let start="sde";try{const v=localStorage.getItem("lens");if(v==="de"||v==="sde")start=v}catch(e){}
 setLens(start);
 
-/* project filters */
-const items=[...document.querySelectorAll(".case,.mini")];
-for(const b of document.querySelectorAll(".filters button"))b.addEventListener("click",()=>{
-  const f=b.dataset.f;
-  for(const x of document.querySelectorAll(".filters button"))x.setAttribute("aria-pressed",x===b?"true":"false");
-  for(const it of items)it.hidden=!(f==="all"||it.dataset.cat.split(" ").includes(f));
-});
 
 /* sketch benchmark bars (from sweep_multi_comparison.tsv, width 16384, depth 4) */
 const bench=[
@@ -442,6 +432,10 @@ const lmin=Math.log10(1e5),lmax=Math.log10(Math.max(...bench.map(b=>b.m)));
 const bm=[...bench].sort((a,b)=>a.m-b.m);
 document.getElementById("mem").innerHTML=bm.map((b,i)=>`<div class="bar${i===0?" hi":""}"><span>${b.n}</span><div class="t"><i style="width:${((Math.log10(b.m)-lmin)/(lmax-lmin)*100).toFixed(1)}%"></i></div><span class="v">${fmtB(b.m)}</span></div>`).join("");
 
+/* current section in nav */
+const navl=[...document.querySelectorAll("nav .links a")];
+const io=new IntersectionObserver(es=>{for(const e of es)if(e.isIntersecting)for(const a of navl)a.classList.toggle("on",a.getAttribute("href")==="#"+e.target.id)},{rootMargin:"-45% 0px -50% 0px"});
+for(const a of navl){const t=document.querySelector(a.getAttribute("href"));if(t)io.observe(t)}
 /* pulse travels the agent flow */
 const fl=document.getElementById("apflow"),pu=fl.querySelector(".pulse");
 const setD=()=>{pu.style.setProperty("--d",(fl.getBoundingClientRect().height-24)+"px")};
