@@ -122,6 +122,8 @@ h2{font-size:clamp(32px,4vw,48px);font-weight:300;letter-spacing:-.02em;line-hei
 .mini p{margin:0 0 10px;color:var(--body)}
 .mini .big{font-size:34px;font-weight:300;color:var(--pink);line-height:1;margin:4px 0 10px}
 .mini .tags{margin-top:auto;padding-top:8px}
+@media(min-width:960px){.mgrid{grid-template-columns:repeat(3,minmax(0,1fr))}.mini.wide{grid-column:span 2}}
+.mini a.more{font-size:15px;font-weight:500;margin-top:10px}
 .lens{display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px;margin:0 0 24px}
 .lens span{font-size:15px;color:var(--mute)}
 .seg{display:inline-flex;background:var(--panel);border:1px solid var(--line);border-radius:999px;padding:4px;gap:4px}
@@ -205,7 +207,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 
 <section class="band alt" id="projects"><div class="wrap">
   <h2>Projects</h2>
-  <p class="sub">Three in depth, then smaller work. Each links to its code.</p>
+  <p class="sub">Three in depth, then six more from work, coursework and earlier builds.</p>
 
   <article class="case" id="p-ap" data-cat="ai data be">
     <div>
@@ -261,7 +263,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
       <h4>What we found</h4>
       <p>BurstSketch was fastest and near-exact on bursty items. Hokusai hit the lowest error (0.00275 at width 32768) but needed up to 39x the Ring Buffer's memory. Ada-Sketch fits under 1 MB at the cost of higher error.</p>
       <div class="tags"><span>Python</span><span>NumPy</span><span>Probabilistic data structures</span><span>Stream processing</span><span>Benchmarking</span></div>
-      <div class="links2"><a class="btn" href="https://github.com/SauravKg1/COMP580-ProbabilisticAlgorithmsAndDataStructures">View code on GitHub ↗</a></div>
+      <div class="links2"><a class="btn" href="https://github.com/SauravKg1/COMP580-ProbabilisticAlgorithmsAndDataStructures/tree/main/project">View code on GitHub ↗</a></div>
     </div>
     <div class="pic">
       <h4 class="ph">Throughput on the 9M-event stream (width 16384, depth 4)</h4>
@@ -305,6 +307,27 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 
   <h3 style="font-size:24px;font-weight:400;margin:48px 0 16px">More projects</h3>
   <div class="mgrid">
+    <article class="mini wide" data-cat="data be">
+      <p class="ctx">SAP Labs, 2022 to 2025</p>
+      <h3>Sustainability Footprint Management</h3>
+      <p>End-to-end system that computes greenhouse gas emissions at product and corporate level (PCF, CCF) for compliance reporting, with freight and production emission logic across multi-tenant customer data.</p>
+      <div class="tags"><span>Java</span><span>SAP HANA</span><span>SAP BTP</span><span>REST APIs</span></div>
+    </article>
+    <article class="mini" data-cat="be">
+      <p class="ctx">SAP Labs, DevOps</p>
+      <h3>CI/CD automation pipeline</h3>
+      <div class="big">−40%</div>
+      <p>GitHub Actions workflows for multi-tenant deployments on SAP BTP and Data Warehouse Cloud, cutting deployment errors 40% and deployment time 25%.</p>
+      <div class="tags"><span>GitHub Actions</span><span>SAP BTP</span><span>CI/CD</span></div>
+    </article>
+    <article class="mini wide" data-cat="data ml">
+      <p class="ctx">COMP 543, Rice, Fall 2025</p>
+      <h3>Big data on AWS EMR</h3>
+      <div class="big">F1 0.976</div>
+      <p>Spark and Hadoop jobs on EMR clusters reading from S3: a PySpark logistic regression with L2 and adaptive learning rate that picks court cases out of ~18.7K documents, a TF-IDF kNN classifier on 20 Newsgroups, and Java MapReduce over NYC taxi trips.</p>
+      <div class="tags"><span>PySpark</span><span>Hadoop MapReduce</span><span>AWS EMR</span><span>Amazon S3</span><span>Java</span></div>
+      <a class="more" href="https://github.com/SauravKg1/COMP543-GradToolsAndModelsForDataScience">View code on GitHub ↗</a>
+    </article>
     <article class="mini" data-cat="ai ml">
       <p class="ctx">Rice, Oct to Dec 2025</p>
       <h3>PacWar: evolving a dominant species</h3>
@@ -315,14 +338,20 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
       <p class="ctx">Machine learning</p>
       <h3>Network anomaly detection</h3>
       <div class="big">91%</div>
-      <p>Trained and compared classifiers on the UNSW network traffic dataset to flag malicious flows; Random Forest performed best.</p>
-      <div class="tags"><span>Python</span><span>scikit-learn</span><span>Random Forest</span></div>
+      <p>An ML pipeline that flags attacks in the UNSW network traffic dataset. Compared models across data types and picked Random Forest as the top performer.</p>
+      <div class="tags"><span>Python</span><span>NumPy</span><span>Keras</span><span>Random Forest</span></div>
     </article>
     <article class="mini" data-cat="be">
-      <p class="ctx">Java backend</p>
+      <p class="ctx">Full-stack Java</p>
       <h3>Banking application</h3>
-      <p>A Java banking application with ACID transactions, so transfers and balance updates stay consistent under failure.</p>
-      <div class="tags"><span>Java</span><span>SQL</span><span>Transactions</span></div>
+      <p>An end-to-end banking simulation with a desktop UI, Java backend and MySQL database. Transfers and balance updates follow ACID principles, so they stay consistent and durable under failure.</p>
+      <div class="tags"><span>Core Java</span><span>Java Swing</span><span>MySQL</span></div>
+    </article>
+    <article class="mini" data-cat="be">
+      <p class="ctx">Full-stack web app</p>
+      <h3>Library management system</h3>
+      <p>A full-stack CRUD system for library inventory and operations, with a Java servlet backend, JSP views and a MySQL database.</p>
+      <div class="tags"><span>Java</span><span>JSP</span><span>Servlets</span><span>MySQL</span></div>
     </article>
   </div>
 </div></section>
